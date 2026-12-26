@@ -23,6 +23,8 @@ When a clock reaches zero it shows "Time's up". The clock cannot see the board, 
 
 **Undo last move** reverses the latest clock press, including after time is up, and the game stays paused so you can check the board and resume deliberately. The first tap, which only starts the clock, is not a move and cannot be undone; use Reset clocks if the wrong player started. Undo history is not saved: after a reload the game comes back paused, and Undo stays disabled until a new move is made.
 
+**Adjust clock times:** to correct the clocks (after an arbiter's decision, for example), pause the game, open Settings and choose Adjust clock times. This also works after time is up: giving the flagged player more time leaves the game paused. Move counts and time controls stay as they are. Applying a change clears the Undo history.
+
 Before the game, each half also shows its time control, for example "Fischer 5 + 3", so you can check it at a glance. It disappears with the first tap.
 
 **Time controls:** Fischer increment, Bronstein delay and simple delay, with quick presets. Each player can have different settings (handicap games), and extra time can be added once after a chosen move (for example 30 minutes after move 40). Moves are counted for each player when they stop their own running clock, so the first tap, which only starts the clock, is not one of them. Turn on "Move counter" in settings to show each player's move count as a small number in the outer corner of their clock.
